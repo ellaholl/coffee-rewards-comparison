@@ -1,0 +1,29 @@
+company: Dunkin
+program_name: "Dunkin' Rewards"
+program_type: points
+currency: Points
+last_verified: 2026-12-29
+source_urls:
+  - https://thepointsguy.com/loyalty-programs/coffee-loyalty-programs/   # redemption table and typical prices
+  - https://www.dunkindonuts.com/en/dunkinrewards   # earn rates, Boosted Status
+  - https://dunkinmenuguide.com/rewards/              # tiers and price ranges, Dec 2026
+region_note: Prices are estimated ranges from published 2026 US price lists, not one store.
+earn:
+  points_per_dollar: 10
+  expiration_months: 12
+  expiration_note: "Points expire 12 months after the last day of the month earned; no extension. Redeemed rewards expire in 30 days."
+  status_tiers: true
+  scenarios:
+    - {name: boosted, points_per_dollar: 12, note: "Boosted: 12 visits in a calendar month, lasts ~3 months"}
+redeemables:
+  - {name: "Drink customization (shot/foam/syrup)", points: 150, price_low: 0.89, price_high: 1.49, category: add_on}
+  - {name: "6 hash browns",                          points: 150, price_low: 1.59, price_high: 2.29, category: food}
+  - {name: "3-ct Munchkins",                         points: 150, price_low: 1.39, price_high: 1.99, category: food}
+  - {name: "Classic donut",                          points: 300, price_low: 1.59, price_high: 2.19, category: food}
+  - {name: "Muffin / iced loaf / 10-ct Munchkins",   points: 400, price_low: 2.29, price_high: 3.99, category: food, basket_roles: [bakery]}
+  - {name: "Wake-Up Wrap",                           points: 500, price_low: 2.99, price_high: 3.89, category: food}
+  - {name: "Bagel with cream cheese",                points: 500, price_low: 3.29, price_high: 4.29, category: food}
+  - {name: "Hot/iced coffee or tea (any size)",      points: 600, price_low: 2.59, price_high: 4.59, category: coffee, basket_roles: [drip_coffee]}
+  - {name: "Non-coffee drink (Refresher/chai/etc.)", points: 800, price_low: 3.79, price_high: 5.69, category: specialty_drink, basket_roles: [specialty_drink]}
+  - {name: "Breakfast sandwich",                     points: 900, price_low: 4.79, price_high: 6.79, category: food, basket_roles: [breakfast_sandwich]}
+  - {name: "Specialty coffee or frozen drink",      points: 950, price_low: 4.49, price_high: 6.19, category: specialty_drink, basket_roles: [specialty_drink]}

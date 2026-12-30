@@ -1,0 +1,29 @@
+company: Cafe Nero
+program_name: "Caffe Nero app stamp card"
+program_type: stamps
+currency: Stamps
+last_verified: 2026-10-25
+source_urls:
+  - https://www.topcashback.co.uk/guides/free-coffee/      # UK: 9 stamps -> free drink
+  - https://support.yoyowallet.com/hc/en-us/articles/360027053631-How-do-I-know-if-I-received-a-stamp
+region_note: Prices are Boston-area ESTIMATES. Program rules are UK-sourced - US not confirmed.
+data_quality:
+  points_table: "UNVERIFIED FOR US. 9 stamps = free barista-made drink is the UK rule; check the US app."
+  prices: "ESTIMATES - replace with real menu prices."
+needs_verification:
+  - "US stamps-per-reward (UK is 9)"
+  - "US reward scope (any barista-made drink? food voucher?)"
+  - "Own-cup double stamps in the US"
+  - "Stamp expiry (unknown)"
+  - "Menu price ranges and average qualifying drink price"
+earn:
+  stamps_per_qualifying_drink: 1
+  avg_qualifying_drink_price: 5.25     # converts stamps into $; the key Nero assumption
+  expiration_months: null
+  expiration_note: "Unknown - treated as no expiry."
+  status_tiers: false
+  scenarios:
+    - {name: own_cup_double, stamps_per_qualifying_drink: 2, note: "Bring-your-own-cup double stamps (UK promo; unverified in US)"}
+redeemables:
+  - {name: "Free drip coffee / americano",  stamps: 9, price_low: 3.75, price_high: 4.75, category: coffee,          basket_roles: [drip_coffee]}
+  - {name: "Free latte / specialty drink",  stamps: 9, price_low: 5.25, price_high: 6.75, category: specialty_drink, basket_roles: [specialty_drink]}

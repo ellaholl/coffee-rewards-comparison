@@ -1,0 +1,676 @@
+{
+  "generated": "2026-12-29",
+  "weights": {
+    "headline": 0.35,
+    "best_case": 0.15,
+    "consistency": 0.15,
+    "accessibility": 0.15,
+    "like_for_like": 0.2
+  },
+  "metric_labels": {
+    "headline": "Median effective return %",
+    "best_case": "Best single redemption %",
+    "consistency": "Variability (CV, lower = steadier)",
+    "accessibility": "Spend to first free drink ($)",
+    "like_for_like": "Standard-basket return %"
+  },
+  "basket_roles_used": [
+    "drip_coffee",
+    "specialty_drink"
+  ],
+  "ranking": [
+    {
+      "company": "Cafe Nero",
+      "program_type": "stamps",
+      "rank": 1,
+      "composite": 100.0,
+      "metrics": {
+        "headline": 11.248624862486249,
+        "best_case": 13.09130913091309,
+        "consistency": 0.21397484810486286,
+        "accessibility": 45.449999999999996,
+        "like_for_like": 11.248624862486249
+      },
+      "scores": {
+        "headline": 100.0,
+        "best_case": 100.0,
+        "consistency": 100.0,
+        "accessibility": 100.0,
+        "like_for_like": 100.0
+      },
+      "metric_ranks": {
+        "headline": 1,
+        "best_case": 1,
+        "consistency": 1,
+        "accessibility": 1,
+        "like_for_like": 1
+      },
+      "rank_range": [
+        1,
+        1
+      ],
+      "expiration_months": null,
+      "last_verified": "2026-12-29",
+      "low_sample": true,
+      "best_item": "Free latte / specialty drink",
+      "worst_item": "Free drip coffee / americano"
+    },
+    {
+      "company": "Dunkin",
+      "program_type": "points",
+      "rank": 2,
+      "composite": 46.26249933182963,
+      "metrics": {
+        "headline": 6.880000000000002,
+        "best_case": 12.933333333333334,
+        "consistency": 0.3542343623152939,
+        "accessibility": 60.0,
+        "like_for_like": 5.878179824561403
+      },
+      "scores": {
+        "headline": 43.2544780331664,
+        "best_case": 98.00861868722767,
+        "consistency": 0.0,
+        "accessibility": 73.32722273143904,
+        "like_for_like": 32.11527903710696
+      },
+      "metric_ranks": {
+        "headline": 2,
+        "best_case": 2,
+        "consistency": 3,
+        "accessibility": 2,
+        "like_for_like": 2
+      },
+      "rank_range": [
+        2,
+        3
+      ],
+      "expiration_months": 12,
+      "last_verified": "2026-12-29",
+      "low_sample": false,
+      "best_item": "6 hash browns",
+      "worst_item": "Specialty coffee or frozen drink"
+    },
+    {
+      "company": "Starbucks",
+      "program_type": "points",
+      "rank": 3,
+      "composite": 9.641838862827772,
+      "metrics": {
+        "headline": 3.5500000000000003,
+        "best_case": 5.158333333333333,
+        "consistency": 0.22667451619281376,
+        "accessibility": 100.0,
+        "like_for_like": 3.3375000000000004
+      },
+      "scores": {
+        "headline": 0.0,
+        "best_case": 0.0,
+        "consistency": 90.94559241885182,
+        "accessibility": 0.0,
+        "like_for_like": 0.0
+      },
+      "metric_ranks": {
+        "headline": 3,
+        "best_case": 3,
+        "consistency": 2,
+        "accessibility": 3,
+        "like_for_like": 3
+      },
+      "rank_range": [
+        2,
+        3
+      ],
+      "expiration_months": 6,
+      "last_verified": "2026-12-29",
+      "low_sample": false,
+      "best_item": "Packaged coffee (bag)",
+      "worst_item": "Hot breakfast item"
+    }
+  ],
+  "sensitivity": {
+    "equal": {
+      "Cafe Nero": 1,
+      "Dunkin": 2,
+      "Starbucks": 3
+    },
+    "return_focused": {
+      "Cafe Nero": 1,
+      "Dunkin": 2,
+      "Starbucks": 3
+    },
+    "accessibility_first": {
+      "Cafe Nero": 1,
+      "Dunkin": 2,
+      "Starbucks": 3
+    },
+    "consistency_first": {
+      "Cafe Nero": 1,
+      "Starbucks": 2,
+      "Dunkin": 3
+    },
+    "default_weights": {
+      "Cafe Nero": 1,
+      "Dunkin": 2,
+      "Starbucks": 3
+    }
+  },
+  "scenarios": {
+    "Cafe Nero": {
+      "base": {
+        "units_per_dollar": 0.19801980198019803,
+        "note": "Entry-level earn rate",
+        "median_return_pct": 11.248624862486249,
+        "max_return_pct": 13.09130913091309,
+        "spend_to_first_drink": 45.449999999999996
+      },
+      "own_cup_double": {
+        "units_per_dollar": 0.39603960396039606,
+        "note": "Extra stamp for bringing a reusable cup",
+        "median_return_pct": 22.497249724972498,
+        "max_return_pct": 26.18261826182618,
+        "spend_to_first_drink": 22.724999999999998
+      }
+    },
+    "Dunkin": {
+      "base": {
+        "units_per_dollar": 10,
+        "note": "Entry-level earn rate",
+        "median_return_pct": 6.880000000000002,
+        "max_return_pct": 12.933333333333334,
+        "spend_to_first_drink": 60.0
+      },
+      "boosted": {
+        "units_per_dollar": 12,
+        "note": "Boosted: 12 visits in a calendar month, lasts ~3 months",
+        "median_return_pct": 8.256,
+        "max_return_pct": 15.52,
+        "spend_to_first_drink": 50.0
+      }
+    },
+    "Starbucks": {
+      "base": {
+        "units_per_dollar": 1.0,
+        "note": "Entry-level earn rate",
+        "median_return_pct": 3.5500000000000003,
+        "max_return_pct": 5.158333333333333,
+        "spend_to_first_drink": 100.0
+      },
+      "gold": {
+        "units_per_dollar": 1.2,
+        "note": "Gold: 500 Stars in 12 months",
+        "median_return_pct": 4.26,
+        "max_return_pct": 6.1899999999999995,
+        "spend_to_first_drink": 83.33333333333334
+      },
+      "reserve": {
+        "units_per_dollar": 1.7,
+        "note": "Reserve: 2,500 Stars in 12 months",
+        "median_return_pct": 6.035,
+        "max_return_pct": 8.769166666666667,
+        "spend_to_first_drink": 58.82352941176471
+      },
+      "green_reload": {
+        "units_per_dollar": 1.5,
+        "note": "Green + reload $50 at a time (25 bonus Stars)",
+        "median_return_pct": 5.325,
+        "max_return_pct": 7.7375,
+        "spend_to_first_drink": 66.66666666666667
+      }
+    }
+  },
+  "categories": {
+    "Cafe Nero": {
+      "coffee": {
+        "n": 1,
+        "mean_return_pct": 9.405940594059407
+      },
+      "specialty_drink": {
+        "n": 1,
+        "mean_return_pct": 13.09130913091309
+      }
+    },
+    "Dunkin": {
+      "add_on": {
+        "n": 1,
+        "mean_return_pct": 7.933333333333333
+      },
+      "food": {
+        "n": 7,
+        "mean_return_pct": 8.463333333333333
+      },
+      "coffee": {
+        "n": 1,
+        "mean_return_pct": 5.9833333333333325
+      },
+      "specialty_drink": {
+        "n": 2,
+        "mean_return_pct": 5.773026315789474
+      }
+    },
+    "Starbucks": {
+      "add_on": {
+        "n": 2,
+        "mean_return_pct": 3.466666666666667
+      },
+      "coffee": {
+        "n": 1,
+        "mean_return_pct": 3.5500000000000003
+      },
+      "food": {
+        "n": 3,
+        "mean_return_pct": 3.386111111111111
+      },
+      "specialty_drink": {
+        "n": 1,
+        "mean_return_pct": 3.125
+      },
+      "merch": {
+        "n": 2,
+        "mean_return_pct": 4.766666666666667
+      }
+    }
+  },
+  "items": [
+    {
+      "company": "Cafe Nero",
+      "name": "Free drip coffee / americano",
+      "category": "coffee",
+      "cost": 9,
+      "cents_per_unit": {
+        "low": 42.77777777777778,
+        "mid": 47.5,
+        "high": 52.22222222222223
+      },
+      "spend": 45.449999999999996,
+      "return_pct": {
+        "low": 8.470847084708472,
+        "mid": 9.405940594059407,
+        "high": 10.341034103410342
+      },
+      "in_aggregate": true
+    },
+    {
+      "company": "Cafe Nero",
+      "name": "Free latte / specialty drink",
+      "category": "specialty_drink",
+      "cost": 9,
+      "cents_per_unit": {
+        "low": 56.111111111111114,
+        "mid": 66.1111111111111,
+        "high": 76.11111111111111
+      },
+      "spend": 45.449999999999996,
+      "return_pct": {
+        "low": 11.111111111111112,
+        "mid": 13.09130913091309,
+        "high": 15.071507150715071
+      },
+      "in_aggregate": true
+    },
+    {
+      "company": "Dunkin",
+      "name": "Drink customization (shot/foam/syrup)",
+      "category": "add_on",
+      "cost": 150,
+      "cents_per_unit": {
+        "low": 0.5933333333333333,
+        "mid": 0.7933333333333332,
+        "high": 0.9933333333333334
+      },
+      "spend": 15.0,
+      "return_pct": {
+        "low": 5.933333333333334,
+        "mid": 7.933333333333333,
+        "high": 9.933333333333334
+      },
+      "in_aggregate": true
+    },
+    {
+      "company": "Dunkin",
+      "name": "6 hash browns",
+      "category": "food",
+      "cost": 150,
+      "cents_per_unit": {
+        "low": 1.06,
+        "mid": 1.2933333333333332,
+        "high": 1.5266666666666666
+      },
+      "spend": 15.0,
+      "return_pct": {
+        "low": 10.600000000000001,
+        "mid": 12.933333333333334,
+        "high": 15.266666666666667
+      },
+      "in_aggregate": true
+    },
+    {
+      "company": "Dunkin",
+      "name": "3-ct Munchkins",
+      "category": "food",
+      "cost": 150,
+      "cents_per_unit": {
+        "low": 0.9266666666666666,
+        "mid": 1.1266666666666667,
+        "high": 1.3266666666666667
+      },
+      "spend": 15.0,
+      "return_pct": {
+        "low": 9.266666666666666,
+        "mid": 11.266666666666666,
+        "high": 13.266666666666666
+      },
+      "in_aggregate": true
+    },
+    {
+      "company": "Dunkin",
+      "name": "Classic donut",
+      "category": "food",
+      "cost": 300,
+      "cents_per_unit": {
+        "low": 0.53,
+        "mid": 0.63,
+        "high": 0.73
+      },
+      "spend": 30.0,
+      "return_pct": {
+        "low": 5.300000000000001,
+        "mid": 6.3,
+        "high": 7.3
+      },
+      "in_aggregate": true
+    },
+    {
+      "company": "Dunkin",
+      "name": "Muffin / iced loaf / 10-ct Munchkins",
+      "category": "food",
+      "cost": 400,
+      "cents_per_unit": {
+        "low": 0.5725,
+        "mid": 0.7850000000000001,
+        "high": 0.9975000000000002
+      },
+      "spend": 40.0,
+      "return_pct": {
+        "low": 5.7250000000000005,
+        "mid": 7.85,
+        "high": 9.975000000000001
+      },
+      "in_aggregate": true
+    },
+    {
+      "company": "Dunkin",
+      "name": "Wake-Up Wrap",
+      "category": "food",
+      "cost": 500,
+      "cents_per_unit": {
+        "low": 0.598,
+        "mid": 0.6880000000000001,
+        "high": 0.778
+      },
+      "spend": 50.0,
+      "return_pct": {
+        "low": 5.98,
+        "mid": 6.880000000000002,
+        "high": 7.780000000000001
+      },
+      "in_aggregate": true
+    },
+    {
+      "company": "Dunkin",
+      "name": "Bagel with cream cheese",
+      "category": "food",
+      "cost": 500,
+      "cents_per_unit": {
+        "low": 0.658,
+        "mid": 0.758,
+        "high": 0.8580000000000001
+      },
+      "spend": 50.0,
+      "return_pct": {
+        "low": 6.58,
+        "mid": 7.580000000000001,
+        "high": 8.58
+      },
+      "in_aggregate": true
+    },
+    {
+      "company": "Dunkin",
+      "name": "Hot/iced coffee or tea (any size)",
+      "category": "coffee",
+      "cost": 600,
+      "cents_per_unit": {
+        "low": 0.43166666666666664,
+        "mid": 0.5983333333333333,
+        "high": 0.765
+      },
+      "spend": 60.0,
+      "return_pct": {
+        "low": 4.316666666666666,
+        "mid": 5.9833333333333325,
+        "high": 7.6499999999999995
+      },
+      "in_aggregate": true
+    },
+    {
+      "company": "Dunkin",
+      "name": "Non-coffee drink (Refresher/chai/etc.)",
+      "category": "specialty_drink",
+      "cost": 800,
+      "cents_per_unit": {
+        "low": 0.47375000000000006,
+        "mid": 0.5925,
+        "high": 0.71125
+      },
+      "spend": 80.0,
+      "return_pct": {
+        "low": 4.7375,
+        "mid": 5.925000000000001,
+        "high": 7.112500000000001
+      },
+      "in_aggregate": true
+    },
+    {
+      "company": "Dunkin",
+      "name": "Breakfast sandwich",
+      "category": "food",
+      "cost": 900,
+      "cents_per_unit": {
+        "low": 0.5322222222222223,
+        "mid": 0.6433333333333333,
+        "high": 0.7544444444444445
+      },
+      "spend": 90.0,
+      "return_pct": {
+        "low": 5.322222222222222,
+        "mid": 6.433333333333334,
+        "high": 7.544444444444444
+      },
+      "in_aggregate": true
+    },
+    {
+      "company": "Dunkin",
+      "name": "Specialty coffee or frozen drink",
+      "category": "specialty_drink",
+      "cost": 950,
+      "cents_per_unit": {
+        "low": 0.47263157894736846,
+        "mid": 0.5621052631578948,
+        "high": 0.651578947368421
+      },
+      "spend": 95.0,
+      "return_pct": {
+        "low": 4.726315789473685,
+        "mid": 5.621052631578947,
+        "high": 6.515789473684211
+      },
+      "in_aggregate": true
+    },
+    {
+      "company": "Starbucks",
+      "name": "Drink customization (shot/syrup/foam)",
+      "category": "add_on",
+      "cost": 25,
+      "cents_per_unit": {
+        "low": 3.2,
+        "mid": 3.6000000000000005,
+        "high": 4.0
+      },
+      "spend": 25.0,
+      "return_pct": {
+        "low": 3.2,
+        "mid": 3.6000000000000005,
+        "high": 4.0
+      },
+      "in_aggregate": true
+    },
+    {
+      "company": "Starbucks",
+      "name": "$2 off any item",
+      "category": "add_on",
+      "cost": 60,
+      "cents_per_unit": {
+        "low": 3.3333333333333335,
+        "mid": 3.3333333333333335,
+        "high": 3.3333333333333335
+      },
+      "spend": 60.0,
+      "return_pct": {
+        "low": 3.3333333333333335,
+        "mid": 3.3333333333333335,
+        "high": 3.3333333333333335
+      },
+      "in_aggregate": true
+    },
+    {
+      "company": "Starbucks",
+      "name": "Brewed coffee or tea",
+      "category": "coffee",
+      "cost": 100,
+      "cents_per_unit": {
+        "low": 2.95,
+        "mid": 3.5500000000000003,
+        "high": 4.15
+      },
+      "spend": 100.0,
+      "return_pct": {
+        "low": 2.95,
+        "mid": 3.5500000000000003,
+        "high": 4.15
+      },
+      "in_aggregate": true
+    },
+    {
+      "company": "Starbucks",
+      "name": "Bakery item",
+      "category": "food",
+      "cost": 100,
+      "cents_per_unit": {
+        "low": 3.45,
+        "mid": 4.1,
+        "high": 4.75
+      },
+      "spend": 100.0,
+      "return_pct": {
+        "low": 3.45,
+        "mid": 4.1,
+        "high": 4.75
+      },
+      "in_aggregate": true
+    },
+    {
+      "company": "Starbucks",
+      "name": "Handcrafted drink (latte/cold brew)",
+      "category": "specialty_drink",
+      "cost": 200,
+      "cents_per_unit": {
+        "low": 2.625,
+        "mid": 3.125,
+        "high": 3.6249999999999996
+      },
+      "spend": 200.0,
+      "return_pct": {
+        "low": 2.625,
+        "mid": 3.125,
+        "high": 3.6249999999999996
+      },
+      "in_aggregate": true
+    },
+    {
+      "company": "Starbucks",
+      "name": "Hot breakfast item",
+      "category": "food",
+      "cost": 200,
+      "cents_per_unit": {
+        "low": 2.475,
+        "mid": 2.975,
+        "high": 3.4750000000000005
+      },
+      "spend": 200.0,
+      "return_pct": {
+        "low": 2.475,
+        "mid": 2.975,
+        "high": 3.4750000000000005
+      },
+      "in_aggregate": true
+    },
+    {
+      "company": "Starbucks",
+      "name": "Sandwich or protein box",
+      "category": "food",
+      "cost": 300,
+      "cents_per_unit": {
+        "low": 2.5166666666666666,
+        "mid": 3.0833333333333335,
+        "high": 3.65
+      },
+      "spend": 300.0,
+      "return_pct": {
+        "low": 2.5166666666666666,
+        "mid": 3.0833333333333335,
+        "high": 3.65
+      },
+      "in_aggregate": true
+    },
+    {
+      "company": "Starbucks",
+      "name": "Packaged coffee (bag)",
+      "category": "merch",
+      "cost": 300,
+      "cents_per_unit": {
+        "low": 4.983333333333333,
+        "mid": 5.158333333333333,
+        "high": 5.333333333333334
+      },
+      "spend": 300.0,
+      "return_pct": {
+        "low": 4.983333333333333,
+        "mid": 5.158333333333333,
+        "high": 5.333333333333334
+      },
+      "in_aggregate": true
+    },
+    {
+      "company": "Starbucks",
+      "name": "Select merchandise",
+      "category": "merch",
+      "cost": 400,
+      "cents_per_unit": {
+        "low": 3.75,
+        "mid": 4.375,
+        "high": 5.0
+      },
+      "spend": 400.0,
+      "return_pct": {
+        "low": 3.75,
+        "mid": 4.375,
+        "high": 5.0
+      },
+      "in_aggregate": true
+    }
+  ],
+  "notes": [
+    "Rewards are valued at typical menu prices, which vary by store.",
+    "Cafe Nero stamps are converted to points-style units using an assumed average drink price."
+  ]
+}

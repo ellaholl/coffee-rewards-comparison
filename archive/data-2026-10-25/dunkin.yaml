@@ -1,0 +1,34 @@
+company: Dunkin
+program_name: "Dunkin' Rewards"
+program_type: points
+currency: Points
+last_verified: 2026-10-25
+source_urls:
+  - https://thepointsguy.com/loyalty-programs/coffee-loyalty-programs/   # redemption table, Sep 2026
+  - https://www.dunkindonuts.com/en/dunkinrewards/dunkin-rewards-terms-and-conditions.html
+region_note: Prices are New England ESTIMATES (see data_quality.prices)
+data_quality:
+  points_table: "Tiers follow TPG (Sep 2026). Redemption costs changed in Oct 2025 and again since; re-check in the app."
+  prices: "ESTIMATES - TPG's typical prices are Arizona; ranges here are widened for New England. Replace with real prices."
+needs_verification:
+  - "Whether a 950-point tier exists (Rivo, Apr 2026, lists 8 tiers up to 950; TPG, Sep 2026, lists 7 up to 900)"
+  - "Classic donut cost: 300 pts (TPG Sep 2026) vs 250 pts (earlier 2025 coverage)"
+  - "Menu price ranges (all items)"
+earn:
+  points_per_dollar: 10
+  expiration_months: 12
+  expiration_note: "Points expire 12 months after the last day of the month earned; no extension. Redeemed rewards expire in 30 days."
+  status_tiers: true
+  scenarios:
+    - {name: boosted, points_per_dollar: 12, note: "Boosted: 12 visits in a calendar month, lasts ~3 months"}
+redeemables:
+  - {name: "Drink customization (shot/foam/syrup)", points: 150, price_low: 0.89, price_high: 1.49, category: add_on}
+  - {name: "6 hash browns",                          points: 150, price_low: 1.59, price_high: 2.29, category: food}
+  - {name: "3-ct Munchkins",                         points: 150, price_low: 1.39, price_high: 1.99, category: food}
+  - {name: "Classic donut",                          points: 300, price_low: 1.49, price_high: 1.99, category: food}
+  - {name: "Muffin / iced loaf / 10-ct Munchkins",   points: 400, price_low: 2.29, price_high: 3.79, category: food, basket_roles: [bakery]}
+  - {name: "Wake-Up Wrap",                           points: 500, price_low: 2.79, price_high: 3.89, category: food}
+  - {name: "Bagel with cream cheese",                points: 500, price_low: 3.29, price_high: 4.29, category: food}
+  - {name: "Hot/iced coffee or tea (any size)",      points: 600, price_low: 2.59, price_high: 4.59, category: coffee, basket_roles: [drip_coffee]}
+  - {name: "Non-coffee drink (Refresher/chai/etc.)", points: 800, price_low: 3.49, price_high: 5.49, category: specialty_drink, basket_roles: [specialty_drink]}
+  - {name: "Breakfast sandwich",                     points: 900, price_low: 4.79, price_high: 6.79, category: food, basket_roles: [breakfast_sandwich]}

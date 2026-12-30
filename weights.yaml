@@ -1,0 +1,17 @@
+# Composite = weighted sum of 0-100 normalized metric scores, minus expiration penalty.
+weights:
+  headline: 0.35        # median effective return %
+  best_case: 0.15       # best single redemption
+  consistency: 0.15     # low variability across items / price range
+  accessibility: 0.15   # spend to first free drink
+  like_for_like: 0.20   # standard basket (roles common to all brands)
+
+expiration_penalty:     # composite points subtracted; first matching row wins
+  - {max_months: 6,  penalty: 4}
+  - {max_months: 12, penalty: 1}
+
+sensitivity_presets:
+  equal:               {headline: 0.2, best_case: 0.2, consistency: 0.2, accessibility: 0.2, like_for_like: 0.2}
+  return_focused:      {headline: 0.5, best_case: 0.2, consistency: 0.0, accessibility: 0.0, like_for_like: 0.3}
+  accessibility_first: {headline: 0.2, best_case: 0.0, consistency: 0.1, accessibility: 0.5, like_for_like: 0.2}
+  consistency_first:   {headline: 0.2, best_case: 0.0, consistency: 0.5, accessibility: 0.1, like_for_like: 0.2}

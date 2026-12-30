@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Coffee rewards, compared</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --tangerine:#F08C21; --butter:#F2D88F; --blush:#E36888; --sea:#6698CC; --matcha:#B4B534;
+  --paper:#FFFCF4; --card:#FFFFFF; --ink:#2B2420; --mute:#7A6F66; --line:#EBE3D0;
+}
+*{box-sizing:border-box}
+html{color-scheme:light}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 15px/1.55 "Outfit",system-ui,-apple-system,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1120px;margin:0 auto;padding:56px 28px 80px}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.1;font-weight:600;letter-spacing:-.02em;margin:0 0 10px}
+.lead{color:var(--mute);font-size:17px;max-width:62ch;margin:0 0 32px}
+.lead b{color:var(--ink);font-weight:500}
+h2{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:48px 0 14px}
+
+/* hero tiles, echoing the swatch layout */
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.tile{border-radius:22px;padding:22px 22px 20px;min-height:210px;display:flex;flex-direction:column;justify-content:space-between}
+.tile .rk{font-size:13px;font-weight:500;opacity:.75}
+.tile .nm{font-size:26px;font-weight:600;letter-spacing:-.01em;margin-top:2px}
+.tile .big{font-size:54px;line-height:1;font-weight:300;letter-spacing:-.03em}
+.tile .cap{font-size:13px;opacity:.8;margin-top:6px;line-height:1.35}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px 20px;overflow-x:auto}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
+@media(max-width:860px){.grid{grid-template-columns:1fr}}
+
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:10px 12px;text-align:right;white-space:nowrap;border-bottom:1px solid var(--line)}
+th{font-size:12px;font-weight:500;color:var(--mute);white-space:normal;vertical-align:bottom;line-height:1.25}
+tr:last-child td{border-bottom:0}
+th:first-child,td:first-child,.l{text-align:left}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px;vertical-align:baseline}
+.sm{color:var(--mute);font-size:12px}
+.note{color:var(--mute);font-size:13px;margin:12px 2px 0}
+.chip{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:1px 10px;font-size:12px;color:var(--mute);margin-left:8px}
+.chip.warn{background:var(--butter);border-color:var(--butter);color:var(--ink)}
+.todo{margin:6px 0 18px 18px;padding:0;color:var(--mute);font-size:14px}
+.todo li{margin:2px 0}
+
+svg{width:100%;height:auto;display:block}
+svg text{font-family:inherit;font-size:11px;fill:var(--mute)}
+svg text.v{fill:var(--ink);font-weight:500}
+svg text.nm{fill:var(--ink);font-size:12px}
+h3{font-size:15px;font-weight:600;margin:0 0 6px}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--mute);margin:0 0 6px}
+.hm td{text-align:center;border:3px solid var(--card);border-radius:8px;padding:10px 6px}
+.hm th{text-align:center}
+.hm td.l,.hm th.l{text-align:left;border-color:transparent;background:none}
+</style>
+</head>
+<body>
+<main>
+<!--BODY-->
+</main>
+</body>
+</html>

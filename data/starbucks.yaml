@@ -1,0 +1,28 @@
+company: Starbucks
+program_name: Starbucks Rewards
+program_type: points
+currency: Stars
+last_verified: 2026-12-29
+source_urls:
+  - https://thepointsguy.com/loyalty-programs/coffee-loyalty-programs/   # redemption table
+  - https://about.starbucks.com/starbucks-rewards-faq/                    # earn rates, value caps, reload bonus, expiry
+region_note: Prices are estimated ranges from published 2026 US price lists, not one store.
+earn:
+  points_per_dollar: 1.0            # Green (base) tier
+  expiration_months: 6
+  expiration_note: "Stars expire 6 months after earning for Green; Gold/Reserve Stars don't expire."
+  status_tiers: true
+  scenarios:
+    - {name: gold,         points_per_dollar: 1.2, note: "Gold: 500 Stars in 12 months"}
+    - {name: reserve,      points_per_dollar: 1.7, note: "Reserve: 2,500 Stars in 12 months"}
+    - {name: green_reload, points_per_dollar: 1.5, note: "Green + reload $50 at a time (25 bonus Stars)"}
+redeemables:
+  - {name: "Drink customization (shot/syrup/foam)", points: 25,  price_low: 0.80, price_high: 1.50, value_cap: 1.00,  category: add_on}
+  - {name: "$2 off any item",                        points: 60,  price_low: 2.00, price_high: 2.00, value_cap: 2.00,  category: add_on}
+  - {name: "Brewed coffee or tea",                   points: 100, price_low: 2.95, price_high: 4.15, value_cap: 6.00,  category: coffee,          basket_roles: [drip_coffee]}
+  - {name: "Bakery item",                            points: 100, price_low: 3.45, price_high: 4.75, value_cap: 6.00,  category: food,            basket_roles: [bakery]}
+  - {name: "Handcrafted drink (latte/cold brew)",    points: 200, price_low: 5.25, price_high: 7.25, value_cap: 10.00, category: specialty_drink, basket_roles: [specialty_drink]}
+  - {name: "Hot breakfast item",                     points: 200, price_low: 4.95, price_high: 6.95, value_cap: 10.00, category: food,            basket_roles: [breakfast_sandwich]}
+  - {name: "Sandwich or protein box",                points: 300, price_low: 7.55, price_high: 10.95, value_cap: 16.00, category: food}
+  - {name: "Packaged coffee (bag)",                  points: 300, price_low: 14.95, price_high: 18.95, value_cap: 16.00, category: merch}
+  - {name: "Select merchandise",                     points: 400, price_low: 15.00, price_high: 25.00, value_cap: 20.00, category: merch}

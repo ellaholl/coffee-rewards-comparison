@@ -1,0 +1,36 @@
+company: Blank Street
+program_name: Blank Street Regulars
+program_type: subscription     # NOT a points program - weekly membership
+currency: USD/week
+last_verified: 2026-10-25
+source_urls:
+  - https://help.blankstreet.com/hc/en-us/articles/10111631517453-What-is-Blank-Street-Regulars
+region_note: Prices are Boston-area ESTIMATES (see data_quality.prices)
+data_quality:
+  points_table: "Plan fees/rules from the Blank Street help center. The old points system was retired (2023)."
+  prices: "ESTIMATES - replace with real menu prices."
+needs_verification:
+  - "Whether any points/stamps program still exists alongside Regulars"
+  - "Current plan fees ($11 / $22 per week + tax) - older coverage showed $8.99 / $17.99"
+  - "Whether Regulars is open to everyone or waitlisted in New England"
+  - "Menu price ranges (all items)"
+earn:
+  expiration_months: null
+  expiration_note: "No points. Membership can be paused/cancelled in app."
+  status_tiers: false
+max_drinks_per_week: 14          # limit: 1 redemption per 2 hours, 14/week
+reference_usage_per_week: 5      # usage level used for headline aggregates
+usage_scenarios: [3, 5, 7, 10, 14]
+plans:
+  - name: "Regulars $11/wk (classics)"
+    weekly_fee: 11.00
+    drink_price_low: 3.25        # hot brew / americano / espresso / tea
+    drink_price_high: 4.50
+    category: coffee
+    basket_roles: [drip_coffee]
+  - name: "Regulars $22/wk (any drink)"
+    weekly_fee: 22.00
+    drink_price_low: 4.50        # incl. lattes, matcha, cold brew
+    drink_price_high: 7.50
+    category: specialty_drink
+    basket_roles: [specialty_drink]

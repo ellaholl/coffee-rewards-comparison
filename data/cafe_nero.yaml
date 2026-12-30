@@ -1,0 +1,21 @@
+company: Cafe Nero
+program_name: "Caffe Nero app stamp card"
+program_type: stamps
+currency: Stamps
+last_verified: 2026-12-29
+source_urls:
+  - https://www.caffenero.com/us/help/faqs            # US rules: 9 stamps, any handmade drink, any size, no stamp expiry, extra stamp for a reusable cup
+  - https://order.online/store/CaffeNero-1041955      # menu prices, 1375 Boylston St, Boston
+  - https://www.pricelisto.com/menu-prices/caffe-nero # menu prices, 700 Atlantic Ave, Boston (Nov 2026)
+region_note: Boston menu prices from online ordering, which can be a little higher than in store.
+earn:
+  stamps_per_qualifying_drink: 1
+  avg_qualifying_drink_price: 5.05     # a regular latte; converts stamps into $; the key Nero assumption
+  expiration_months: null
+  expiration_note: "Stamps never expire. A completed card (the free drink) expires after 18 months."
+  status_tiers: false
+  scenarios:
+    - {name: own_cup_double, stamps_per_qualifying_drink: 2, note: "Extra stamp for bringing a reusable cup"}
+redeemables:
+  - {name: "Free drip coffee / americano",  stamps: 9, price_low: 3.85, price_high: 4.70, category: coffee,          basket_roles: [drip_coffee]}
+  - {name: "Free latte / specialty drink",  stamps: 9, price_low: 5.05, price_high: 6.85, category: specialty_drink, basket_roles: [specialty_drink]}

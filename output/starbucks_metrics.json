@@ -1,0 +1,328 @@
+{
+  "schema_version": 1,
+  "company": "Starbucks",
+  "program_name": "Starbucks Rewards",
+  "program_type": "points",
+  "currency": "Stars",
+  "last_verified": "2026-12-29",
+  "source_urls": [
+    "https://thepointsguy.com/loyalty-programs/coffee-loyalty-programs/",
+    "https://about.starbucks.com/starbucks-rewards-faq/"
+  ],
+  "region_note": "Prices are estimated ranges from published 2026 US price lists, not one store.",
+  "headline_scenario": "base",
+  "earn": {
+    "units_per_dollar": 1.0,
+    "dollars_per_100_units": 100.0,
+    "expiration_months": 6,
+    "expiration_note": "Stars expire 6 months after earning for Green; Gold/Reserve Stars don't expire.",
+    "spend_to_first_reward": 25.0,
+    "spend_to_first_drink": 100.0
+  },
+  "items": [
+    {
+      "name": "Drink customization (shot/syrup/foam)",
+      "category": "add_on",
+      "basket_roles": [],
+      "cost": 25,
+      "value": {
+        "low": 0.8,
+        "mid": 0.9,
+        "high": 1.0
+      },
+      "cents_per_unit": {
+        "low": 3.2,
+        "mid": 3.6000000000000005,
+        "high": 4.0
+      },
+      "spend_required": 25.0,
+      "return_pct": {
+        "low": 3.2,
+        "mid": 3.6000000000000005,
+        "high": 4.0
+      },
+      "price_capped": true,
+      "in_aggregate": true
+    },
+    {
+      "name": "$2 off any item",
+      "category": "add_on",
+      "basket_roles": [],
+      "cost": 60,
+      "value": {
+        "low": 2.0,
+        "mid": 2.0,
+        "high": 2.0
+      },
+      "cents_per_unit": {
+        "low": 3.3333333333333335,
+        "mid": 3.3333333333333335,
+        "high": 3.3333333333333335
+      },
+      "spend_required": 60.0,
+      "return_pct": {
+        "low": 3.3333333333333335,
+        "mid": 3.3333333333333335,
+        "high": 3.3333333333333335
+      },
+      "price_capped": false,
+      "in_aggregate": true
+    },
+    {
+      "name": "Brewed coffee or tea",
+      "category": "coffee",
+      "basket_roles": [
+        "drip_coffee"
+      ],
+      "cost": 100,
+      "value": {
+        "low": 2.95,
+        "mid": 3.5500000000000003,
+        "high": 4.15
+      },
+      "cents_per_unit": {
+        "low": 2.95,
+        "mid": 3.5500000000000003,
+        "high": 4.15
+      },
+      "spend_required": 100.0,
+      "return_pct": {
+        "low": 2.95,
+        "mid": 3.5500000000000003,
+        "high": 4.15
+      },
+      "price_capped": false,
+      "in_aggregate": true
+    },
+    {
+      "name": "Bakery item",
+      "category": "food",
+      "basket_roles": [
+        "bakery"
+      ],
+      "cost": 100,
+      "value": {
+        "low": 3.45,
+        "mid": 4.1,
+        "high": 4.75
+      },
+      "cents_per_unit": {
+        "low": 3.45,
+        "mid": 4.1,
+        "high": 4.75
+      },
+      "spend_required": 100.0,
+      "return_pct": {
+        "low": 3.45,
+        "mid": 4.1,
+        "high": 4.75
+      },
+      "price_capped": false,
+      "in_aggregate": true
+    },
+    {
+      "name": "Handcrafted drink (latte/cold brew)",
+      "category": "specialty_drink",
+      "basket_roles": [
+        "specialty_drink"
+      ],
+      "cost": 200,
+      "value": {
+        "low": 5.25,
+        "mid": 6.25,
+        "high": 7.25
+      },
+      "cents_per_unit": {
+        "low": 2.625,
+        "mid": 3.125,
+        "high": 3.6249999999999996
+      },
+      "spend_required": 200.0,
+      "return_pct": {
+        "low": 2.625,
+        "mid": 3.125,
+        "high": 3.6249999999999996
+      },
+      "price_capped": false,
+      "in_aggregate": true
+    },
+    {
+      "name": "Hot breakfast item",
+      "category": "food",
+      "basket_roles": [
+        "breakfast_sandwich"
+      ],
+      "cost": 200,
+      "value": {
+        "low": 4.95,
+        "mid": 5.95,
+        "high": 6.95
+      },
+      "cents_per_unit": {
+        "low": 2.475,
+        "mid": 2.975,
+        "high": 3.4750000000000005
+      },
+      "spend_required": 200.0,
+      "return_pct": {
+        "low": 2.475,
+        "mid": 2.975,
+        "high": 3.4750000000000005
+      },
+      "price_capped": false,
+      "in_aggregate": true
+    },
+    {
+      "name": "Sandwich or protein box",
+      "category": "food",
+      "basket_roles": [],
+      "cost": 300,
+      "value": {
+        "low": 7.55,
+        "mid": 9.25,
+        "high": 10.95
+      },
+      "cents_per_unit": {
+        "low": 2.5166666666666666,
+        "mid": 3.0833333333333335,
+        "high": 3.65
+      },
+      "spend_required": 300.0,
+      "return_pct": {
+        "low": 2.5166666666666666,
+        "mid": 3.0833333333333335,
+        "high": 3.65
+      },
+      "price_capped": false,
+      "in_aggregate": true
+    },
+    {
+      "name": "Packaged coffee (bag)",
+      "category": "merch",
+      "basket_roles": [],
+      "cost": 300,
+      "value": {
+        "low": 14.95,
+        "mid": 15.475,
+        "high": 16.0
+      },
+      "cents_per_unit": {
+        "low": 4.983333333333333,
+        "mid": 5.158333333333333,
+        "high": 5.333333333333334
+      },
+      "spend_required": 300.0,
+      "return_pct": {
+        "low": 4.983333333333333,
+        "mid": 5.158333333333333,
+        "high": 5.333333333333334
+      },
+      "price_capped": true,
+      "in_aggregate": true
+    },
+    {
+      "name": "Select merchandise",
+      "category": "merch",
+      "basket_roles": [],
+      "cost": 400,
+      "value": {
+        "low": 15.0,
+        "mid": 17.5,
+        "high": 20.0
+      },
+      "cents_per_unit": {
+        "low": 3.75,
+        "mid": 4.375,
+        "high": 5.0
+      },
+      "spend_required": 400.0,
+      "return_pct": {
+        "low": 3.75,
+        "mid": 4.375,
+        "high": 5.0
+      },
+      "price_capped": true,
+      "in_aggregate": true
+    }
+  ],
+  "aggregates": {
+    "n": 9,
+    "mean": 3.6999999999999997,
+    "median": 3.5500000000000003,
+    "median_low": 3.2,
+    "median_high": 4.0,
+    "min": 2.975,
+    "max": 5.158333333333333,
+    "stdev": 0.719881355965458,
+    "spread_ratio": 1.733893557422969,
+    "consistency_cv": 0.22667451619281376,
+    "best_item": "Packaged coffee (bag)",
+    "worst_item": "Hot breakfast item",
+    "median_cents_per_unit": 3.5500000000000003,
+    "low_sample": false
+  },
+  "by_category": {
+    "add_on": {
+      "n": 2,
+      "mean_return_pct": 3.466666666666667
+    },
+    "coffee": {
+      "n": 1,
+      "mean_return_pct": 3.5500000000000003
+    },
+    "food": {
+      "n": 3,
+      "mean_return_pct": 3.386111111111111
+    },
+    "specialty_drink": {
+      "n": 1,
+      "mean_return_pct": 3.125
+    },
+    "merch": {
+      "n": 2,
+      "mean_return_pct": 4.766666666666667
+    }
+  },
+  "basket": {
+    "drip_coffee": 3.5500000000000003,
+    "bakery": 4.1,
+    "specialty_drink": 3.125,
+    "breakfast_sandwich": 2.975
+  },
+  "scenarios": {
+    "base": {
+      "units_per_dollar": 1.0,
+      "note": "Entry-level earn rate",
+      "median_return_pct": 3.5500000000000003,
+      "max_return_pct": 5.158333333333333,
+      "spend_to_first_drink": 100.0
+    },
+    "gold": {
+      "units_per_dollar": 1.2,
+      "note": "Gold: 500 Stars in 12 months",
+      "median_return_pct": 4.26,
+      "max_return_pct": 6.1899999999999995,
+      "spend_to_first_drink": 83.33333333333334
+    },
+    "reserve": {
+      "units_per_dollar": 1.7,
+      "note": "Reserve: 2,500 Stars in 12 months",
+      "median_return_pct": 6.035,
+      "max_return_pct": 8.769166666666667,
+      "spend_to_first_drink": 58.82352941176471
+    },
+    "green_reload": {
+      "units_per_dollar": 1.5,
+      "note": "Green + reload $50 at a time (25 bonus Stars)",
+      "median_return_pct": 5.325,
+      "max_return_pct": 7.7375,
+      "spend_to_first_drink": 66.66666666666667
+    }
+  },
+  "flags": {
+    "n_redemption_levels": 6,
+    "has_status_tiers": true,
+    "has_expiration": true,
+    "value_model": "capped_fixed_value"
+  }
+}

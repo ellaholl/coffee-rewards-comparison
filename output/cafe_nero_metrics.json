@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "company": "Cafe Nero",
+  "program_name": "Caffe Nero app stamp card",
+  "program_type": "stamps",
+  "currency": "Stamps",
+  "last_verified": "2026-12-29",
+  "source_urls": [
+    "https://www.caffenero.com/us/help/faqs",
+    "https://order.online/store/CaffeNero-1041955",
+    "https://www.pricelisto.com/menu-prices/caffe-nero"
+  ],
+  "region_note": "Boston menu prices from online ordering, which can be a little higher than in store.",
+  "headline_scenario": "base",
+  "earn": {
+    "units_per_dollar": 0.19801980198019803,
+    "dollars_per_100_units": 505.0,
+    "expiration_months": null,
+    "expiration_note": "Stamps never expire. A completed card (the free drink) expires after 18 months.",
+    "avg_qualifying_drink_price": 5.05,
+    "assumption": "stamp->$ conversion",
+    "spend_to_first_reward": 45.449999999999996,
+    "spend_to_first_drink": 45.449999999999996
+  },
+  "items": [
+    {
+      "name": "Free drip coffee / americano",
+      "category": "coffee",
+      "basket_roles": [
+        "drip_coffee"
+      ],
+      "cost": 9,
+      "value": {
+        "low": 3.85,
+        "mid": 4.275,
+        "high": 4.7
+      },
+      "cents_per_unit": {
+        "low": 42.77777777777778,
+        "mid": 47.5,
+        "high": 52.22222222222223
+      },
+      "spend_required": 45.449999999999996,
+      "return_pct": {
+        "low": 8.470847084708472,
+        "mid": 9.405940594059407,
+        "high": 10.341034103410342
+      },
+      "price_capped": false,
+      "in_aggregate": true
+    },
+    {
+      "name": "Free latte / specialty drink",
+      "category": "specialty_drink",
+      "basket_roles": [
+        "specialty_drink"
+      ],
+      "cost": 9,
+      "value": {
+        "low": 5.05,
+        "mid": 5.949999999999999,
+        "high": 6.85
+      },
+      "cents_per_unit": {
+        "low": 56.111111111111114,
+        "mid": 66.1111111111111,
+        "high": 76.11111111111111
+      },
+      "spend_required": 45.449999999999996,
+      "return_pct": {
+        "low": 11.111111111111112,
+        "mid": 13.09130913091309,
+        "high": 15.071507150715071
+      },
+      "price_capped": false,
+      "in_aggregate": true
+    }
+  ],
+  "aggregates": {
+    "n": 2,
+    "mean": 11.248624862486249,
+    "median": 11.248624862486249,
+    "median_low": 9.790979097909792,
+    "median_high": 12.706270627062707,
+    "min": 9.405940594059407,
+    "max": 13.09130913091309,
+    "stdev": 2.6059490835807835,
+    "spread_ratio": 1.3918128654970756,
+    "consistency_cv": 0.21397484810486286,
+    "best_item": "Free latte / specialty drink",
+    "worst_item": "Free drip coffee / americano",
+    "median_cents_per_unit": 56.80555555555555,
+    "low_sample": true
+  },
+  "by_category": {
+    "coffee": {
+      "n": 1,
+      "mean_return_pct": 9.405940594059407
+    },
+    "specialty_drink": {
+      "n": 1,
+      "mean_return_pct": 13.09130913091309
+    }
+  },
+  "basket": {
+    "drip_coffee": 9.405940594059407,
+    "specialty_drink": 13.09130913091309
+  },
+  "scenarios": {
+    "base": {
+      "units_per_dollar": 0.19801980198019803,
+      "note": "Entry-level earn rate",
+      "median_return_pct": 11.248624862486249,
+      "max_return_pct": 13.09130913091309,
+      "spend_to_first_drink": 45.449999999999996
+    },
+    "own_cup_double": {
+      "units_per_dollar": 0.39603960396039606,
+      "note": "Extra stamp for bringing a reusable cup",
+      "median_return_pct": 22.497249724972498,
+      "max_return_pct": 26.18261826182618,
+      "spend_to_first_drink": 22.724999999999998
+    }
+  },
+  "flags": {
+    "n_redemption_levels": 1,
+    "has_status_tiers": false,
+    "has_expiration": false,
+    "value_model": "item_price"
+  }
+}

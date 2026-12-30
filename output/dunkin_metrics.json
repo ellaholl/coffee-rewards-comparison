@@ -1,0 +1,361 @@
+{
+  "schema_version": 1,
+  "company": "Dunkin",
+  "program_name": "Dunkin' Rewards",
+  "program_type": "points",
+  "currency": "Points",
+  "last_verified": "2026-12-29",
+  "source_urls": [
+    "https://thepointsguy.com/loyalty-programs/coffee-loyalty-programs/",
+    "https://www.dunkindonuts.com/en/dunkinrewards",
+    "https://dunkinmenuguide.com/rewards/"
+  ],
+  "region_note": "Prices are estimated ranges from published 2026 US price lists, not one store.",
+  "headline_scenario": "base",
+  "earn": {
+    "units_per_dollar": 10,
+    "dollars_per_100_units": 10.0,
+    "expiration_months": 12,
+    "expiration_note": "Points expire 12 months after the last day of the month earned; no extension. Redeemed rewards expire in 30 days.",
+    "spend_to_first_reward": 15.0,
+    "spend_to_first_drink": 60.0
+  },
+  "items": [
+    {
+      "name": "Drink customization (shot/foam/syrup)",
+      "category": "add_on",
+      "basket_roles": [],
+      "cost": 150,
+      "value": {
+        "low": 0.89,
+        "mid": 1.19,
+        "high": 1.49
+      },
+      "cents_per_unit": {
+        "low": 0.5933333333333333,
+        "mid": 0.7933333333333332,
+        "high": 0.9933333333333334
+      },
+      "spend_required": 15.0,
+      "return_pct": {
+        "low": 5.933333333333334,
+        "mid": 7.933333333333333,
+        "high": 9.933333333333334
+      },
+      "price_capped": false,
+      "in_aggregate": true
+    },
+    {
+      "name": "6 hash browns",
+      "category": "food",
+      "basket_roles": [],
+      "cost": 150,
+      "value": {
+        "low": 1.59,
+        "mid": 1.94,
+        "high": 2.29
+      },
+      "cents_per_unit": {
+        "low": 1.06,
+        "mid": 1.2933333333333332,
+        "high": 1.5266666666666666
+      },
+      "spend_required": 15.0,
+      "return_pct": {
+        "low": 10.600000000000001,
+        "mid": 12.933333333333334,
+        "high": 15.266666666666667
+      },
+      "price_capped": false,
+      "in_aggregate": true
+    },
+    {
+      "name": "3-ct Munchkins",
+      "category": "food",
+      "basket_roles": [],
+      "cost": 150,
+      "value": {
+        "low": 1.39,
+        "mid": 1.69,
+        "high": 1.99
+      },
+      "cents_per_unit": {
+        "low": 0.9266666666666666,
+        "mid": 1.1266666666666667,
+        "high": 1.3266666666666667
+      },
+      "spend_required": 15.0,
+      "return_pct": {
+        "low": 9.266666666666666,
+        "mid": 11.266666666666666,
+        "high": 13.266666666666666
+      },
+      "price_capped": false,
+      "in_aggregate": true
+    },
+    {
+      "name": "Classic donut",
+      "category": "food",
+      "basket_roles": [],
+      "cost": 300,
+      "value": {
+        "low": 1.59,
+        "mid": 1.8900000000000001,
+        "high": 2.19
+      },
+      "cents_per_unit": {
+        "low": 0.53,
+        "mid": 0.63,
+        "high": 0.73
+      },
+      "spend_required": 30.0,
+      "return_pct": {
+        "low": 5.300000000000001,
+        "mid": 6.3,
+        "high": 7.3
+      },
+      "price_capped": false,
+      "in_aggregate": true
+    },
+    {
+      "name": "Muffin / iced loaf / 10-ct Munchkins",
+      "category": "food",
+      "basket_roles": [
+        "bakery"
+      ],
+      "cost": 400,
+      "value": {
+        "low": 2.29,
+        "mid": 3.14,
+        "high": 3.99
+      },
+      "cents_per_unit": {
+        "low": 0.5725,
+        "mid": 0.7850000000000001,
+        "high": 0.9975000000000002
+      },
+      "spend_required": 40.0,
+      "return_pct": {
+        "low": 5.7250000000000005,
+        "mid": 7.85,
+        "high": 9.975000000000001
+      },
+      "price_capped": false,
+      "in_aggregate": true
+    },
+    {
+      "name": "Wake-Up Wrap",
+      "category": "food",
+      "basket_roles": [],
+      "cost": 500,
+      "value": {
+        "low": 2.99,
+        "mid": 3.4400000000000004,
+        "high": 3.89
+      },
+      "cents_per_unit": {
+        "low": 0.598,
+        "mid": 0.6880000000000001,
+        "high": 0.778
+      },
+      "spend_required": 50.0,
+      "return_pct": {
+        "low": 5.98,
+        "mid": 6.880000000000002,
+        "high": 7.780000000000001
+      },
+      "price_capped": false,
+      "in_aggregate": true
+    },
+    {
+      "name": "Bagel with cream cheese",
+      "category": "food",
+      "basket_roles": [],
+      "cost": 500,
+      "value": {
+        "low": 3.29,
+        "mid": 3.79,
+        "high": 4.29
+      },
+      "cents_per_unit": {
+        "low": 0.658,
+        "mid": 0.758,
+        "high": 0.8580000000000001
+      },
+      "spend_required": 50.0,
+      "return_pct": {
+        "low": 6.58,
+        "mid": 7.580000000000001,
+        "high": 8.58
+      },
+      "price_capped": false,
+      "in_aggregate": true
+    },
+    {
+      "name": "Hot/iced coffee or tea (any size)",
+      "category": "coffee",
+      "basket_roles": [
+        "drip_coffee"
+      ],
+      "cost": 600,
+      "value": {
+        "low": 2.59,
+        "mid": 3.59,
+        "high": 4.59
+      },
+      "cents_per_unit": {
+        "low": 0.43166666666666664,
+        "mid": 0.5983333333333333,
+        "high": 0.765
+      },
+      "spend_required": 60.0,
+      "return_pct": {
+        "low": 4.316666666666666,
+        "mid": 5.9833333333333325,
+        "high": 7.6499999999999995
+      },
+      "price_capped": false,
+      "in_aggregate": true
+    },
+    {
+      "name": "Non-coffee drink (Refresher/chai/etc.)",
+      "category": "specialty_drink",
+      "basket_roles": [
+        "specialty_drink"
+      ],
+      "cost": 800,
+      "value": {
+        "low": 3.79,
+        "mid": 4.74,
+        "high": 5.69
+      },
+      "cents_per_unit": {
+        "low": 0.47375000000000006,
+        "mid": 0.5925,
+        "high": 0.71125
+      },
+      "spend_required": 80.0,
+      "return_pct": {
+        "low": 4.7375,
+        "mid": 5.925000000000001,
+        "high": 7.112500000000001
+      },
+      "price_capped": false,
+      "in_aggregate": true
+    },
+    {
+      "name": "Breakfast sandwich",
+      "category": "food",
+      "basket_roles": [
+        "breakfast_sandwich"
+      ],
+      "cost": 900,
+      "value": {
+        "low": 4.79,
+        "mid": 5.79,
+        "high": 6.79
+      },
+      "cents_per_unit": {
+        "low": 0.5322222222222223,
+        "mid": 0.6433333333333333,
+        "high": 0.7544444444444445
+      },
+      "spend_required": 90.0,
+      "return_pct": {
+        "low": 5.322222222222222,
+        "mid": 6.433333333333334,
+        "high": 7.544444444444444
+      },
+      "price_capped": false,
+      "in_aggregate": true
+    },
+    {
+      "name": "Specialty coffee or frozen drink",
+      "category": "specialty_drink",
+      "basket_roles": [
+        "specialty_drink"
+      ],
+      "cost": 950,
+      "value": {
+        "low": 4.49,
+        "mid": 5.34,
+        "high": 6.19
+      },
+      "cents_per_unit": {
+        "low": 0.47263157894736846,
+        "mid": 0.5621052631578948,
+        "high": 0.651578947368421
+      },
+      "spend_required": 95.0,
+      "return_pct": {
+        "low": 4.726315789473685,
+        "mid": 5.621052631578947,
+        "high": 6.515789473684211
+      },
+      "price_capped": false,
+      "in_aggregate": true
+    }
+  ],
+  "aggregates": {
+    "n": 11,
+    "mean": 7.700550239234449,
+    "median": 6.880000000000002,
+    "median_low": 5.7250000000000005,
+    "median_high": 7.780000000000001,
+    "min": 5.621052631578947,
+    "max": 12.933333333333334,
+    "stdev": 2.3421499963173082,
+    "spread_ratio": 2.3008739076154807,
+    "consistency_cv": 0.3542343623152939,
+    "best_item": "6 hash browns",
+    "worst_item": "Specialty coffee or frozen drink",
+    "median_cents_per_unit": 0.6880000000000001,
+    "low_sample": false
+  },
+  "by_category": {
+    "add_on": {
+      "n": 1,
+      "mean_return_pct": 7.933333333333333
+    },
+    "food": {
+      "n": 7,
+      "mean_return_pct": 8.463333333333333
+    },
+    "coffee": {
+      "n": 1,
+      "mean_return_pct": 5.9833333333333325
+    },
+    "specialty_drink": {
+      "n": 2,
+      "mean_return_pct": 5.773026315789474
+    }
+  },
+  "basket": {
+    "bakery": 7.85,
+    "drip_coffee": 5.9833333333333325,
+    "specialty_drink": 5.773026315789474,
+    "breakfast_sandwich": 6.433333333333334
+  },
+  "scenarios": {
+    "base": {
+      "units_per_dollar": 10,
+      "note": "Entry-level earn rate",
+      "median_return_pct": 6.880000000000002,
+      "max_return_pct": 12.933333333333334,
+      "spend_to_first_drink": 60.0
+    },
+    "boosted": {
+      "units_per_dollar": 12,
+      "note": "Boosted: 12 visits in a calendar month, lasts ~3 months",
+      "median_return_pct": 8.256,
+      "max_return_pct": 15.52,
+      "spend_to_first_drink": 50.0
+    }
+  },
+  "flags": {
+    "n_redemption_levels": 8,
+    "has_status_tiers": true,
+    "has_expiration": true,
+    "value_model": "item_price"
+  }
+}

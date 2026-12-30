@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Coffee rewards, compared</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --tangerine:#F08C21; --butter:#F2D88F; --blush:#E36888; --sea:#6698CC; --matcha:#B4B534;
+  --cream:#FBF1D6; --ink:#2B2420; --mute:#74695F; --line:#E8DCBB; --brick:#B23A5A;
+  --olive:#A9A46C; --mist:#C6D8E6;           /* linen stripe colours: matcha and sea, softened */
+}
+*{box-sizing:border-box}
+html{color-scheme:light}
+body{margin:0;color:var(--ink);font:400 15px/1.55 "Outfit",system-ui,-apple-system,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .32 0 0 0 0 .26 0 0 0 0 .14 0 0 0 .2 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E"),
+    repeating-linear-gradient(90deg,var(--olive) 0 38px,var(--mist) 38px 52px);
+  background-color:var(--olive)}
+
+/* storefront-style header */
+.announce{background:var(--olive);color:var(--cream);text-align:center;font-size:12px;letter-spacing:.06em;padding:7px 12px;border-bottom:1px solid rgba(43,36,32,.15)}
+.bar{background:var(--cream);display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:16px clamp(16px,4vw,48px)}
+.logo{font-size:26px;font-weight:600;letter-spacing:-.02em;color:var(--brick);text-decoration:none}
+nav{display:flex;gap:26px;flex-wrap:wrap}
+nav a{color:var(--ink);text-decoration:none;font-size:14px}
+nav a:hover{color:var(--brick)}
+.dash{height:20px;background:var(--cream) repeating-linear-gradient(90deg,transparent 0 10px,var(--brick) 10px 18px,transparent 18px 32px) 0 6px/auto 8px no-repeat}
+
+main{max-width:1120px;margin:0 auto;padding:44px 24px 80px}
+.hero{background:var(--cream);max-width:640px;margin:0 auto 34px;padding:34px 36px;text-align:center;box-shadow:0 1px 0 rgba(43,36,32,.12)}
+.hero h1{font-size:clamp(26px,4.5vw,36px);line-height:1.1;font-weight:600;letter-spacing:-.02em;margin:0 0 12px}
+.hero p{color:var(--mute);font-size:16px;margin:0}
+.hero b{color:var(--ink);font-weight:500}
+h2{display:inline-block;background:var(--cream);font-size:12px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--ink);margin:46px 0 14px;padding:5px 14px}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--mute);margin:0 0 12px;background:var(--cream);padding:6px 14px;width:fit-content}
+
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.tile{padding:22px 22px 20px;min-height:210px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 1px 0 rgba(43,36,32,.15)}
+.tile .rk{font-size:13px;font-weight:500;opacity:.75}
+.tile .nm{font-size:26px;font-weight:600;letter-spacing:-.01em;margin-top:2px}
+.tile .big{font-size:54px;line-height:1;font-weight:300;letter-spacing:-.03em}
+.tile .cap{font-size:13px;opacity:.8;margin-top:6px;line-height:1.35}
+
+.card{background:var(--cream);padding:18px 22px;overflow-x:auto;box-shadow:0 1px 0 rgba(43,36,32,.12)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
+@media(max-width:860px){.grid{grid-template-columns:1fr}}
+
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:10px 12px;text-align:right;white-space:nowrap;border-bottom:1px solid var(--line)}
+th{font-size:12px;font-weight:500;color:var(--mute);white-space:normal;vertical-align:bottom;line-height:1.25}
+tr:last-child td{border-bottom:0}
+th:first-child,td:first-child,.l{text-align:left}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px}
+.sm{color:var(--mute);font-size:12px}
+.note{color:var(--mute);font-size:13px;margin:12px 2px 0}
+.chip{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:1px 10px;font-size:12px;color:var(--mute);margin-left:8px}
+.chip.warn{background:var(--butter);border-color:var(--butter);color:var(--ink)}
+.todo{margin:6px 0 18px 18px;padding:0;color:var(--mute);font-size:14px}
+.todo li{margin:2px 0}
+
+svg{width:100%;height:auto;display:block}
+svg text{font-family:inherit;font-size:11px;fill:var(--mute)}
+svg text.v{fill:var(--ink);font-weight:500}
+svg text.nm{fill:var(--ink);font-size:12px}
+h3{font-size:15px;font-weight:600;margin:0 0 6px}
+.hm td{text-align:center;border:3px solid var(--cream);padding:10px 6px}
+.hm th{text-align:center}
+.hm td.l,.hm th.l{text-align:left;border-color:transparent;background:none}
+</style>
+</head>
+<body>
+<div class="announce"><!--ANNOUNCE--></div>
+<header>
+  <div class="bar">
+    <a class="logo" href="#top">coffee rewards</a>
+    <nav><a href="#ranking">ranking</a><a href="#returns">returns</a><a href="#weights">weightings</a><a href="#rewards">all rewards</a><a href="#checks">data checks</a></nav>
+  </div>
+  <div class="dash"></div>
+</header>
+<main id="top">
+<!--BODY-->
+</main>
+</body>
+</html>
